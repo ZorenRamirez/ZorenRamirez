@@ -2,9 +2,9 @@
 
 Finance student at Washington State University, building **Sundae**.
 
-## Sunday Plan
+## Sundae
 
-A WSU student can already search hundreds of clubs, events and internships. The hard part is deciding what to actually do this week. [Sunday Plan](https://github.com/ZorenRamirez/SundayPlan) answers with a short list of actions matched to your major and year.
+A WSU student can already search hundreds of clubs, events and internships. The hard part is deciding what to actually do this week. [Sundae](https://github.com/ZorenRamirez/SundayPlan) answers with a short list of actions matched to your major and year.
 
 - WSU clubs and events from the public WSU Involve feed
 - Internships from 24 public employer job boards
@@ -19,6 +19,6 @@ I come at this from the finance side. I decide what the app should do, direct AI
 
 ## Now
 
-- Preparing Sunday Plan as my business plan competition project
+- Preparing Sundae as my business plan competition project
 - Learning the web basics underneath it: HTML, CSS, JavaScript, Git, hosting and sign-in
 - Planning a small pilot with WSU students
