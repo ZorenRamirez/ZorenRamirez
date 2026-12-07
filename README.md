@@ -1,6 +1,6 @@
 # Zoren Ramirez
 
-Finance student at Washington State University, building **Sunday Plan**.
+Finance student at Washington State University, building **Sundae**.
 
 ## Sunday Plan
 
